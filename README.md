@@ -1,1 +1,1 @@
-# First_CSS_Lab
+This Repository includes the tasks i performed in Lab, i learned about CSS.
